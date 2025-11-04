@@ -1,0 +1,36 @@
+# Indica que este é o arquivo principal
+root = true
+
+# ----- Configurações gerais (valem para todos os arquivos) -----
+[*]
+charset = utf-8                  # Garante codificação UTF-8
+end_of_line = lf                 # Usa LF (Linux/macOS) como padrão — evita conflito com CRLF do Windows
+insert_final_newline = true      # Adiciona uma linha em branco no fim do arquivo
+trim_trailing_whitespace = true  # Remove espaços no final das linhas
+indent_style = space             # Usa espaços (não tabulações)
+indent_size = 2                  # Recuo de 2 espaços — padrão do React/JS
+max_line_length = 120            # Limite de 120 caracteres por linha
+
+# ----- Arquivos JavaScript e TypeScript -----
+[*.{js,jsx,ts,tsx}]
+indent_size = 2
+quote_type = single              # Preferência por aspas simples
+insert_final_newline = true
+
+# ----- Arquivos JSON -----
+[*.{json,jsonc}]
+indent_size = 2
+quote_type = double              # JSON usa aspas duplas obrigatoriamente
+
+# ----- Arquivos Markdown -----
+[*.md]
+trim_trailing_whitespace = false # Mantém espaços no final de linhas
+indent_size = 2
+
+# ----- Arquivos YAML -----
+[*.{yml,yaml}]
+indent_size = 2
+
+# ----- Arquivos CSS, SCSS, HTML -----
+[*.{css,scss,html}]
+indent_size = 2
